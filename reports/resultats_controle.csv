@@ -1,0 +1,9 @@
+﻿modele,accuracy,f1_macro
+CAMeLBERT,0.781,0.699
+Régression logistique (mots + caractères),0.748,0.657
+Régression logistique (mots),0.728,0.626
+SVM linéaire (mots + caractères),0.741,0.62
+Random Forest (mots),0.676,0.585
+SVM linéaire (mots),0.721,0.577
+Naive Bayes (mots),0.696,0.488
+Classe majoritaire,0.646,0.262

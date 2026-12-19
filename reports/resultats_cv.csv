@@ -1,0 +1,8 @@
+﻿modele,parametres,f1_macro_cv,ecart_type,duree_s
+Classe majoritaire,{},0.2872,0.0,6.6938
+Naive Bayes (mots),{'clf__alpha': 0.1},0.5214,0.0026,6.7792
+Random Forest (mots),{'clf__min_samples_leaf': 5},0.5982,0.0008,42.6571
+Régression logistique (mots),{'clf__alpha': 0.3},0.6808,0.0051,15.5106
+Régression logistique (mots + caractères),{'clf__alpha': 1},0.7146,0.0069,84.153
+SVM linéaire (mots),{'clf__C': 1},0.6587,0.0064,8.4943
+SVM linéaire (mots + caractères),{'clf__C': 0.3},0.6965,0.0051,54.9551

@@ -1,0 +1,15 @@
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+address = "localhost"
+
+[theme]
+base = "dark"
+primaryColor = "#5B7CFA"
+backgroundColor = "#11141C"
+secondaryBackgroundColor = "#1D2230"
+textColor = "#E8EBF4"

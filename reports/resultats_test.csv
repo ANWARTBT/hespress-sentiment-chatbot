@@ -1,0 +1,8 @@
+﻿modele,accuracy,f1_macro
+Régression logistique (mots + caractères),0.84,0.726
+SVM linéaire (mots + caractères),0.863,0.725
+Régression logistique (mots),0.831,0.697
+SVM linéaire (mots),0.843,0.678
+Random Forest (mots),0.737,0.602
+Naive Bayes (mots),0.822,0.538
+Classe majoritaire,0.757,0.287

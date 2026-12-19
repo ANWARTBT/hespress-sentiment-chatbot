@@ -1,0 +1,5 @@
+﻿modele,f1_macro,auc
+Classe majoritaire,0.437,0.5
+Rubrique + sentiment,0.59,0.637
+Texte,0.627,0.702
+Texte + rubrique + sentiment,0.621,0.702
