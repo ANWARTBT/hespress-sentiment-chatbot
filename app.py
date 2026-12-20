@@ -4,6 +4,10 @@ from pathlib import Path
 import joblib
 import streamlit as st
 
+import nltk
+nltk.download('stopwords', quiet=True)
+nltk.download('punkt', quiet=True)
+
 from src.preprocessing import nettoyer
 
 NOMS = {"negative": "négatif", "neutral": "neutre", "positive": "positif"}
